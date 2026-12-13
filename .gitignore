@@ -1,0 +1,15 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints and temp files
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Optional: ignore notebooks with "checkpoint" or "untitled" in the name
+*checkpoint*.ipynb
+Untitled*.ipynb
